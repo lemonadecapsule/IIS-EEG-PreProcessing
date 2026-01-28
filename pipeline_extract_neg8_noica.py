@@ -32,24 +32,6 @@ BANDPASS_L = 1.0
 BANDPASS_H = 40.0
 KEEP_EOG_IN_EEG = True
 
-# ---------- 通道重命名映射 ----------
-RENAME_DICT = {
-    '1': 'Oz',
-    '2': 'Fpz',
-    '3': 'M2',
-    '4': 'CPz',
-    '5': 'M1',
-    '6': 'FCz',
-    'T9': 'CP3',
-    'T10': 'CP4',
-    'A1': 'FC3',
-    'A2': 'FC4',
-    'P9': 'FT7',
-    'P10': 'FT8',
-    'F9': 'TP7',
-    'F10': 'TP8'
-}
-
 # ---------- ECG 通道（7 导联） ----------
 ECG_CHANNELS = ['LEAD_I', 'LEAD_II', 'LEAD_III', 'aVR', 'aVL', 'aVF', 'V1']
 ECG_NAME_KEYWORDS = tuple(ECG_CHANNELS)
